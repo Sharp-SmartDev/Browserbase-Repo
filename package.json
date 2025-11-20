@@ -1,0 +1,30 @@
+{
+  "name": "browserbase-quickstart-selenium-js",
+  "version": "0.0.1",
+  "description": "A template to use Selenium with Browserbase",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/browserbase/quickstart-selenium-js.git"
+  },
+  "private": true,
+  "author": "Paul Klein <paul@browserbase.com>",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/browserbase/quickstart-selenium-js/issues"
+  },
+  "homepage": "https://github.com/browserbase/quickstart-selenium-js#readme",
+  "dependencies": {
+    "@browserbasehq/sdk": "^2.6.0",
+    "selenium-webdriver": "^4.36.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.19",
+    "@types/selenium-webdriver": "^4.1.28",
+    "typescript": "^5.7.3"
+  }
+}
